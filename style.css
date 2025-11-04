@@ -1,0 +1,69 @@
+#home {
+  background-color: #ffe6f0 !important;
+}
+#home h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  color: #333;
+}
+
+.btn-pink {
+  background-color: #e0558b;
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #c94478;
+  color: white;
+}
+
+.navbar {
+  background-color: #e0558b !important;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ffd6eb !important;
+}
+
+.navbar .navbar-brand {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.8rem;
+  color: white !important;
+}
+
+.ballerina-img {
+  margin-top: 1rem;
+}
+
+.navbar .nav-link {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ffd6eb !important;
+}
+
+#about {
+  background-color: white;
+  color: #333;
+}
+
+#home, #services {
+  background-color: #ffe6f0 !important;
+}
+
+#contact {
+  margin-top: 80px;
+}
+
+#home, #services, #contact {
+  background-color: #ffe6f0 !important;
+}
